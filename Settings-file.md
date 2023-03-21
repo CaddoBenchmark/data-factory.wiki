@@ -2,6 +2,8 @@
 
 For providing more persistent metadata of each `.caddo` file we store settings in separate file. This file should be provided in working directory of your project.
 
+Sample file could be found in repository.
+
 ## Semantics
 
 `data.input.path` - path of input data to process (preferably `.csv`)
