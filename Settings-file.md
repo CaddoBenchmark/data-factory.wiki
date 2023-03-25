@@ -6,7 +6,7 @@ Sample file could be found in repository.
 
 ## Semantics
 
-`data.settings_file.path` - path of settings file (.yaml), is needed during .caddo file creation
+`data.settings_file.path` - path of settings file (`.yaml`), is needed during .caddo file creation. default path is: `settings.yaml`
  
 `data.input.path` - path of input data to process (preferably `.csv`)
 
