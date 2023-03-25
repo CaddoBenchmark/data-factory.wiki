@@ -67,4 +67,14 @@ def extract(dataset):
 
 #### ♿️ Running `data-factory`
 
-*TODO*
+
+#### Install via pip
+
+```
+user@computer:~$ pip install caddo-data-factory
+```
+
+#### Run from command line
+```
+user@computer:~$ caddo_data_factory --confiuration {{path to configuration `.yaml` file}}
+```
