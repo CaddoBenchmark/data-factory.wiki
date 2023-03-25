@@ -8,6 +8,8 @@ For more reusable and consistent file generation we provide all configuration vi
 
 ```yaml
 data:
+  settings_file:
+    path: ../data_samples/settings.yaml
   input:
     path: dataset.csv
     separator: '$'
@@ -25,7 +27,7 @@ data:
       number: 2
       seeds:
         from_list:
-        from_file: seeds.yaml
+        from_file: ../data_samples/seeds.yaml
 ```
 
 This file is always named `settings.yaml` and should be kept in this same directory as working directory.
