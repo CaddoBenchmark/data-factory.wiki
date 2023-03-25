@@ -6,6 +6,8 @@ Sample file could be found in repository.
 
 ## Semantics
 
+`data.settings_file.path` - path of settings file (.yaml), is needed during .caddo file creation
+ 
 `data.input.path` - path of input data to process (preferably `.csv`)
 
 `data.input.separator` - separator used in `.csv` file
