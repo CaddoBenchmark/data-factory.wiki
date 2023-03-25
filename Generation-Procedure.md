@@ -76,5 +76,5 @@ user@computer:~$ pip install caddo-data-factory
 
 #### Run from command line
 ```
-user@computer:~$ caddo_data_factory --confiuration {{path to configuration `.yaml` file}}
+user@computer:~$ who knows.....  [ TODO ]
 ```
