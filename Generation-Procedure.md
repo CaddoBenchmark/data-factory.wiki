@@ -34,16 +34,27 @@ By default this file is named `settings.yaml` and should be kept in this same di
 
 ### Explanation of each field: 
 `settings_file.path` - the same path which was given with `--configuration` flag (or `settings.yaml` if deafult options were used). Is needed for creating of `.caddo` file and its validating
+
 `input.path` - the path to the input data, data file can have any name but needs to be .csv format
+
 `input.separator` - separator used in input data
+
 `extraction.function.path` - name of python file which contains the `extract` function, it has to be in the working directory and it is because of dynamic functions import limitations
+
 `output.file.name` - name for `.csv` file that will be in result after extraction process
+
 `output.file.separator` - separator used in output file
+
 `splitting.runs` - number of datasets to generate
+
 `splitting.folding.method` - method of folding (currently only option is `KFOLD` or `SKFOLD`
+
 `splitting.folding.number` - number of fold generated in in dataset
+
 `splitting.folding.seeds.from_list` - use only if you want to put the seeds by hand, if not then leave this field empty
+
 `splitting.folding.seeds.from_file` - use only if you want to upload seeds from `.yaml` file
+
 
 #### 🍣 Supplying raw data to pack into `.caddo`
 
@@ -89,5 +100,10 @@ user@computer:~$ pip install caddo-data-factory
 
 #### Run from command line
 ```
-user@computer:~$ who knows.....  [ TODO ]
+user@computer:~$ python caddo_data_factory 
+```
+
+#### Avaiable flags:
+```
+--configuration {{path_to_settings_file}}
 ```
