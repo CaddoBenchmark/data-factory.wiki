@@ -100,7 +100,7 @@ user@computer:~$ pip install caddo-data-factory
 
 #### Run from command line
 ```
-user@computer:~$ python caddo_data_factory 
+user@computer:~$ python -m caddo_data_factory 
 ```
 
 #### Avaiable flags:
