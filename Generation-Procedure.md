@@ -4,7 +4,7 @@ Generation of new `.caddo` file is simple. It consists of:
 
 #### 🖊 Creation of configuration file
 
-For more reusable and consistent file generation we provide all configuration via simple config file. Semantics of this file can be found [here](https://github.com/CaddoBenchmark/data-factory/wiki/Settings-file). Sample configuration file coudl look like this:
+For more reusable and consistent file generation we provide all configuration via simple config file. Semantics of this file can be found [here](https://github.com/CaddoBenchmark/data-factory/wiki/Settings-file). Sample configuration file could look like this:
 
 ```yaml
 data:
@@ -30,7 +30,20 @@ data:
         from_file: ../data_samples/seeds.yaml
 ```
 
-This file is always named `settings.yaml` and should be kept in this same directory as working directory.
+By default this file is named `settings.yaml` and should be kept in this same directory as working directory. So if you want to run program without any additional configuration flags, then make sure that you put this file in working directory. You can change the name of file and the whole path and the execute run command with additional flag `--configuration {{path_to_settings_file}}`.
+
+### Explanation of each field: 
+`settings_file.path` - the same path which was given with `--configuration` flag (or `settings.yaml` if deafult options were used). Is needed for creating of `.caddo` file and its validating
+`input.path` - the path to the input data, data file can have any name but needs to be .csv format
+`input.separator` - separator used in input data
+`extraction.function.path` - name of python file which contains the `extract` function, it has to be in the working directory and it is because of dynamic functions import limitations
+`output.file.name` - name for `.csv` file that will be in result after extraction process
+`output.file.separator` - separator used in output file
+`splitting.runs` - number of datasets to generate
+`splitting.folding.method` - method of folding (currently only option is `KFOLD` or `SKFOLD`
+`splitting.folding.number` - number of fold generated in in dataset
+`splitting.folding.seeds.from_list` - use only if you want to put the seeds by hand, if not then leave this field empty
+`splitting.folding.seeds.from_file` - use only if you want to upload seeds from `.yaml` file
 
 #### 🍣 Supplying raw data to pack into `.caddo`
 
