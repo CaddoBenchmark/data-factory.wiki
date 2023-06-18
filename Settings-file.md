@@ -24,6 +24,8 @@ Sample file could be found in repository.
 
 `data.output.splitting.folding.number` - number of folds in generated dataset
 
+`data.output.splitting.folding.seeds.auto_generate` - with this option set to True, seed will be auto generated and saved in result `.caddo` file - in that case, seeds provided by the user will not be read by the program
+
 `data.output.splitting.folding.seeds.from_list` - seeds used to generate folds (exclusive with `from_file` option)
 
 `data.output.splitting.folding.seeds.from_file` - file with seeds used to generate folds (exclusive with `from_list` option)
